@@ -23,7 +23,7 @@
 
 ;; Zig code support
 (use-package zig-mode
-  :config (add-to-list 'auto-mode-alist '("\\.zig\\'" . zig-mode)))
+  :mode "\\.zig\\'")
 
 ;; (use-package zig-ts-mode
 ;;   :disabled
@@ -119,9 +119,10 @@
                   (flymake-mode t)
                   (flymake-show-buffer-diagnostics))))
 
+
 ;; Jinja 2 formatting for Go and Ansible
 (use-package jinja2-mode
-  :config (setq jinja2-enable-indent-on-save t))
+  :custom (jinja2-enable-indent-on-save t))
 
 
 ;;LLM support

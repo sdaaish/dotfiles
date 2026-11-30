@@ -29,7 +29,7 @@
 
 
 (defun project-find-go-module (dir)
-  (when-let ((root (locate-dominating-file dir "go.mod")))
+  (when-let* ((root (locate-dominating-file dir "go.mod")))
     (cons 'go-module root)))
 
 (add-hook 'project-find-functions #'project-find-go-module)

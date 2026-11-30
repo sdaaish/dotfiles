@@ -97,8 +97,8 @@
   "Create note whose contents include the text between BEG and END.
 Prompt for title and keywords of the new note."
   (interactive "r")
-  (if-let (((region-active-p))
-           (text (buffer-substring-no-properties beg end)))
+  (if-let* (((region-active-p))
+            (text (buffer-substring-no-properties beg end)))
       (progn
         (denote (denote--title-prompt) (denote--keywords-prompt))
         (insert text))
