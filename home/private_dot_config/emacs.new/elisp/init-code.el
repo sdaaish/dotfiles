@@ -191,6 +191,15 @@
               ("C-c C-r" .  recompile))
   :hook (nim-mode . my-nim-mode))
 
+
+;; Flymake for TS and JS
+(use-package flymake-jsts
+  :straight '(flymake-jsts
+              :type git
+              :host github
+              :repo "orzechowskid/flymake-jsts"
+              :branch "main"))
+
 ;; Typescript and Javascript
 (use-package tsx-mode
   :straight '(tsx-mode
@@ -201,14 +210,6 @@
   :mode "\\.tsx\\'"
   :custom
   (tsx-mode-enable-css-in-js t))
-
-;; Flymake for TS and JS
-(use-package flymake-jsts
-  :straight '(flymake-jsts
-              :type git
-              :host github
-              :repo "orzechowskid/flymake-jsts"
-              :branch "main"))
 
 (provide 'init-code)
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
