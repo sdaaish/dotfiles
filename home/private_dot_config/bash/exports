@@ -77,6 +77,9 @@ export GCC_COLORS='error=01;31:warning=01;35:note=01;36:caret=01;32:locus=01:quo
 [ -d "$HOME/go/bin" ] && export PATH="$PATH:$HOME/go/bin"
 export GOPATH="$HOME/go"
 
+# Nim
+[ -d "$HOME/.nimble/bin" ] && export PATH="$PATH:$HOME/.nimble/bin"
+
 # Local binaries
 [ -d "$HOME/.local/bin" ] && export PATH="$HOME/.local/bin:$PATH"
 

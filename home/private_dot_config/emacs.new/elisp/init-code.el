@@ -182,9 +182,9 @@
   (defun my-nim-mode()
     (auto-fill-mode 0)
     (electric-indent-local-mode 0)
-    (aggressive-indent-mode 0)
+    (aggressive-indent-mode 1)
     (flymake-mode 1)
-    (nimsuggest-mode 0))
+    (nimsuggest-mode 1))
 
   :mode ("\\.nim\\'" "\\.nims\\'")
   :bind (:map nim-mode-map
