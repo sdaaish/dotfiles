@@ -47,6 +47,7 @@
   (add-to-list 'aggressive-indent-excluded-modes 'go-ts-mode)
   (add-to-list 'aggressive-indent-excluded-modes 'python-mode)
   (add-to-list 'aggressive-indent-excluded-modes 'python-ts-mode)
+  (add-to-list 'aggressive-indent-excluded-modes 'nim-mode)
   :hook ((emacs-lisp-mode) . (lambda () (aggressive-indent-mode t))))
 
 
