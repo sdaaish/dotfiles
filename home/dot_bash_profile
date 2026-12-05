@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 # -*- mode: bash; -*-
 
+# Import environment
+[ -f "${HOME}/.config/bash/exports" ] && source "${HOME}/.config/bash/exports"
+
 # Don't import anything if this is non-interactive
 [[ $- == *i* ]] || return 0
 

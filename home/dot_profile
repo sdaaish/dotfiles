@@ -7,6 +7,9 @@
 # see /usr/share/doc/bash/examples/startup-files for examples.
 # the files are located in the bash-doc package.
 
+# Import environment
+[ -f "${HOME}/.config/bash/exports" ] && source "${HOME}/.config/bash/exports"
+
 # Don't import anything if this is non-interactive
 [[ $- == *i* ]] || return 0
 

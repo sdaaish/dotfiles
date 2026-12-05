@@ -21,7 +21,7 @@ case $- in
 esac
 
 # load shell dotfiles
-for file in "${HOME}"/.config/bash/{aliases,functions,exports}
+for file in "${HOME}"/.config/bash/{aliases,functions}
 do
     # shellcheck source=/dev/null # Ignore SC1090, SC1091 for these files
     source "${file}"
