@@ -40,12 +40,14 @@
 
   (add-to-list 'eglot-server-programs
                '((python-base-mode :language-id python) . ("ty" "server")))
+  (add-to-list 'eglot-server-programs
+               '((nim-mode :language-id nim) . ("nimlangserver")))
   :hook
-  (python-ts-mode . superword-mode)
-  (python-ts-mode . hs-minor-mode)
-  (python-ts-mode . (lambda () (set-fill-column 88)))
-  ((c-ts-mode go-ts-mode python-ts-mode zig-mode) . eglot-ensure)
-  ((c-ts-mode go-ts-mode python-ts-mode zig-mode) . eglot-format-buffer-on-save))
+  (python-base-mode . superword-mode)
+  (python-base-mode . hs-minor-mode)
+  (python-base-mode . (lambda () (set-fill-column 88)))
+  ((c-ts-mode go-ts-mode nim-mode python-base-mode zig-mode) . eglot-ensure)
+  ((c-ts-mode go-ts-mode nim-mode python-base-mode zig-mode) . eglot-format-buffer-on-save))
 
 (use-package flycheck)
 
