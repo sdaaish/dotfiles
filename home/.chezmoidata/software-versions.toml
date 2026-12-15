@@ -1,17 +1,17 @@
 # Version info for software
 
-ageVersion = "v1.3.1"
-ageSha256 = "bdc69c09cbdd6cf8b1f333d372a1f58247b3a33146406333e30c0f26e8f51377"
+ageVersion = "v1.4.0"
+ageSha256 = "63d2f666efd5456eff86c956449ecb322f2b6eb6c5a5af4714ebb318650867cd"
 
-minisignVersion = "0.12"
-minisignSha256 = "9a599b48ba6eb7b1e80f12f36b94ceca7c00b7a5173c95c3efc88d9822957e73"
+minisignVersion = "2.0.1"
+minisignSha256 = "a6e6f0eb5affcd13b730fcd04acc0537c9260ef03eee0b510af2c35255c4273d"
 
 # https://github.com/junegunn/fzf/releases/
-fzfVersion = "0.70.0"
-fzfSha256 = "8fd0e0b93bdf64ba90081ffb6658d77ea5a024c122b36852b1de30f9d2733754"
+fzfVersion = "0.76.0"
+fzfSha256 = "7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5"
 
-direnvVersion = "v2.37.1"
-direnvSha256 = "1f1b93dd6f38523fde26dfac96151ef9d31a374e3005cd3345fb93555ae0c9b5"
+direnvVersion = "v2.38.2"
+direnvSha256 = "148820a187930d36ca6a204504e5cdb30d8396cd1a97e64c3b3f10d793c11247"
 
 zlsVersion = "0.15.1"
 zlsSha256 = "3bb38f522cb23213e8c075ac6b170273fe49b4274b8c12b034cc496407400067"
@@ -22,17 +22,17 @@ csvlensSha256 = "e4f91427a43b36ccd899d5bbf850020720e6a29c79c6b986757a83039a7fe60
 tealdeerVersion = "1.7.2"
 tealdeerSha256= "d30bbd35b962bfab5cd3aaef2ece5316ee6f732d25e3f665ddb2797f9d64ee0f"
 
-keloraVersion = "v1.4.10"
-keloraSha256 = "2aaf45f497085489dcc14467a8fc7de758c788d3929704ff70d42894c5cdc3ea"
+keloraVersion = "v2.3.0"
+keloraSha256 = "d9644f644f3c035bfedd9139ae93e2084a09e1af47d28224b464e6b205429b6f"
 
 age_plugin_tpmVersion = "v1.0.1"
 age_plugin_tpmSha256 = "ba5930cef12998e1bf5e979bcbb45e4e4cefdac773144b57f7e9e391c8c7e3fe"
 
-age_plugin_yubikeyVersion = "v0.5.0"
-age_plugin_yubikeySha256 = "019b35a13fc81be56d73d0723db0a2082fbd04c936c2c6836381111f7f51b2c3"
+age_plugin_yubikeyVersion = "v0.6.0"
+age_plugin_yubikeySha256 = "dfe9977e0f66933860b744f1ba5b486fa25bb169805a9cfd00897164e5673656"
 
-paperageVersion = "v1.5.0"
-paperageSha256 = "89722cb8fb4a13b5b63741c6818aef114ae478e6bf368ad6dc0e9ba50736216c"
+paperageVersion = "v1.6.1"
+paperageSha256 = "5102a8d10a394bab4de34791cef037bd9b012c3ccf424b90491f6016380c1271"
 
-dotenvxVersion = "v1.61.1"
-dotenvxSha256 = "98c98b203701eb3af7682da4966f221221c58e47a8b6c60f2e9b00b607762a6f"
+dotenvxVersion = "v2.38.2"
+dotenvxSha256 = "18196e97e94124de756cc728a1472bc242c81d9760733880522471f81484454e"
