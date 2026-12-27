@@ -25,8 +25,8 @@ tealdeerSha256= "d30bbd35b962bfab5cd3aaef2ece5316ee6f732d25e3f665ddb2797f9d64ee0
 keloraVersion = "v2.3.0"
 keloraSha256 = "d9644f644f3c035bfedd9139ae93e2084a09e1af47d28224b464e6b205429b6f"
 
-age_plugin_tpmVersion = "v1.0.1"
-age_plugin_tpmSha256 = "ba5930cef12998e1bf5e979bcbb45e4e4cefdac773144b57f7e9e391c8c7e3fe"
+age_plugin_tpmVersion = "v1.1.0"
+age_plugin_tpmSha256 = "22781aa53d36bd5336f0ab86f6c5b8c11c619d232729b77e512bd9a9555964c0"
 
 age_plugin_yubikeyVersion = "v0.6.0"
 age_plugin_yubikeySha256 = "dfe9977e0f66933860b744f1ba5b486fa25bb169805a9cfd00897164e5673656"
